@@ -1,0 +1,299 @@
+<style>
+  .pp-years{ display:flex; flex-wrap:wrap; gap:0.4rem; }
+  .pp-y{ font:inherit; font-family:var(--f-mono); font-size:0.9rem; cursor:pointer; padding:0.3rem 0.8rem; border-radius:999px; border:1px solid var(--accent); background:var(--surface); color:var(--ink); display:inline-flex; gap:0.35rem; align-items:center; }
+  .pp-y[aria-pressed="true"]{ background:var(--accent); color:var(--accent-ink); }
+  .pp-y small{ font-size:0.7rem; opacity:0.85; }
+  .pp-sec{ background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:0.9rem 1rem; display:grid; gap:0.7rem; box-shadow:var(--shadow); }
+  .pp-sec > h3{ font-size:1.05rem; display:flex; justify-content:space-between; gap:0.6rem; align-items:baseline; flex-wrap:wrap; }
+  .pp-sec > h3 span{ font-family:var(--f-mono); font-size:0.78rem; color:var(--ink-muted); font-weight:400; }
+  .pp-row{ display:flex; gap:0.3rem; align-items:center; flex-wrap:wrap; }
+  .pp-n{ font-family:var(--f-mono); font-size:0.82rem; width:1.9rem; color:var(--ink-muted); text-align:right; }
+  .pp-o{ font:inherit; font-family:var(--f-mono); font-size:0.85rem; cursor:pointer; min-width:2rem; height:2rem; border-radius:6px; border:1px solid var(--line); background:var(--surface-2); color:var(--ink); padding:0; }
+  .pp-o[aria-pressed="true"], .opt-btn[aria-pressed="true"]{ background:var(--accent-soft); border-color:var(--accent); box-shadow:inset 0 0 0 1px var(--accent); font-weight:700; }
+  .opt-btn.right, .opt-btn.right[aria-pressed="true"], .pp-o.right[aria-pressed="true"]{ background:var(--accent); color:var(--accent-ink); border-color:var(--accent); }
+  .opt-btn.wrong[aria-pressed="true"], .pp-o.wrong[aria-pressed="true"]{ background:var(--bad-soft); color:var(--bad); border-color:var(--bad); box-shadow:none; }
+  .pp-o.right{ background:var(--accent); color:var(--accent-ink); border-color:var(--accent); }
+  .pp-o.wrong{ background:var(--bad-soft); color:var(--bad); border-color:var(--bad); }
+  .pp-o:disabled{ cursor:default; }
+  .opt-btn b{ font-family:var(--f-mono); font-weight:700; margin-right:0.4rem; }
+  .q-mini{ display:grid; gap:0.35rem; }
+  .q-mini .opt-list{ grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); }
+  .q-mini .opt-btn{ padding:0.35rem 0.6rem; }
+  .ex{ font-size:0.88rem; background:var(--surface-2); border-radius:6px; padding:0.45rem 0.7rem; }
+  .ex .vd{ margin-right:0.4rem; }
+  .pp-in{ font:inherit; font-family:var(--f-en); width:100%; max-width:420px; padding:0.35rem 0.6rem; border:1px solid var(--line); border-radius:6px; background:var(--surface); color:var(--ink); }
+  .pp-go{ font:inherit; font-weight:700; cursor:pointer; padding:0.7rem 1rem; border-radius:10px; border:1px solid var(--accent); background:var(--accent); color:var(--accent-ink); }
+  .pp-go.ghost{ background:var(--surface); color:var(--accent); }
+  .pp-score{ background:var(--accent-soft); border:1px solid var(--line); border-radius:12px; padding:1rem 1.1rem; display:grid; gap:0.6rem; }
+  .pp-score .big{ font-family:var(--f-mono); font-size:2.4rem; font-weight:700; color:var(--accent); line-height:1; }
+  .pp-self{ display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:0.5rem; }
+  .pp-self label{ display:grid; gap:0.15rem; font-size:0.82rem; color:var(--ink-muted); }
+  .pp-self input{ font:inherit; font-family:var(--f-mono); padding:0.3rem 0.5rem; border:1px solid var(--line); border-radius:6px; background:var(--surface); color:var(--ink); }
+  .pp-warn{ color:var(--bad); font-size:0.9rem; }
+  .struct-opts{ display:grid; gap:0.4rem; font-family:var(--f-en); font-size:1rem; }
+  .struct-opts div{ background:var(--surface-2); border:1px solid var(--line); border-radius:6px; padding:0.4rem 0.7rem; }
+  .struct-opts b{ font-family:var(--f-mono); color:var(--accent); margin-right:0.35rem; }
+  .bars{ display:grid; gap:0.45rem; }
+  .bar{ display:grid; grid-template-columns:8.5rem 1fr 3rem; gap:0.6rem; align-items:center; font-size:0.88rem; }
+  .bar i{ display:block; height:20px; background:var(--accent); border-radius:4px; }
+  .bar span:last-child{ font-family:var(--f-mono); }
+  .timerbar{ display:flex; flex-wrap:wrap; gap:0.6rem; align-items:center; }
+  .timer{ font-family:var(--f-mono); font-size:1.3rem; font-weight:700; color:var(--accent); }
+  .timer.late{ color:var(--bad); }
+  .ref{ font-family:var(--f-en); font-size:1rem; }
+  .pp-hist td, .pp-hist th{ font-size:0.88rem; }
+</style>
+
+<header class="hero">
+  <span class="eyebrow">歷屆試題與實戰・原創模擬試卷</span>
+  <h1>學測英文模擬試卷</h1>
+  <p class="sub">寫完歷屆試題之後的加強練習。每一份都是完整的 116 學測新題型（含 5 選 4 篇章結構、混合題、中譯英、作文），直接在頁面上作答，按「交卷」自動批改並顯示每一題的解析。</p>
+</header>
+
+<div class="lede">
+  <p>題目為原創，命題方式參考各區模擬考與近年學測：詞彙題考常見字的延伸用法、閱讀取材科普・歷史・時事，並有圖表、公告類的圖文整合題。建議每週一份，搭配計時器一次寫完 100 分鐘。</p>
+  <div class="pp-years" id="mpPick" role="group" aria-label="選擇試卷"></div>
+  <div class="timerbar"><span class="timer mono" id="mpTimer">100:00</span><button class="pp-go ghost" type="button" id="mpTimerBtn">開始計時</button><span class="dx-note" id="mpTimerNote"></span></div>
+</div>
+
+<section class="part" id="mpMain"></section>
+
+<section class="part">
+  <span class="part-kicker">我的模擬考成績</span>
+  <div class="table-wrap"><table class="pp-hist"><thead><tr><th>試卷</th><th>選擇題</th><th>混合題</th><th>總分</th><th>日期</th></tr></thead><tbody id="mpHist"></tbody></table></div>
+  <ul class="clean">
+    <li>選擇題與混合題的選擇、填空會自動批改；混合題填空若寫法不同但意思正確，可以自己調整混合題分數。</li>
+    <li>中譯英每題 4 分、每個錯誤扣 0.5 分；作文 20 分，請對照<a href="段落結構與評分標準.html">評分標準頁</a>自評。</li>
+    <li>錯的題目記到<a href="錯題本.html">錯題本</a>，生字丟進<a href="單字學習區.html">單字學習區</a>。</li>
+    <li>作答與成績存在這台裝置的瀏覽器裡。</li>
+  </ul>
+</section>
+
+<footer>
+  <p>本頁試題為原創練習題，並非任何一區模擬考或大考中心的原題；混合題表格數據為練習用虛構數據。題型與配分依 115 學年度學測英文試卷結構設計。</p>
+  <div class="id"><span>筱葳學測英文</span><span>原創模擬試卷</span></div>
+</footer>
+</div>
+
+<script src="mock-papers.js"></script>
+<script>
+(function(){
+  var P=window.MOCK_PAPERS||[], SKEY='mockpapers-v1', S;
+  try{ S=JSON.parse(localStorage.getItem(SKEY)||'null')||{}; }catch(e){ S={}; }
+  if(!S.p) S.p={};
+  function save(){ try{ localStorage.setItem(SKEY, JSON.stringify(S)); }catch(e){} }
+  function $(id){ return document.getElementById(id); }
+  function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+  function paras(t){ return t.split(/\n\n/).map(function(p){ return '<p>'+esc(p).replace(/\{\{(\d+)\}\}/g,'<span class="blank">$1</span>')+'</p>'; }).join(''); }
+  function todayStr(){ var t=new Date(Date.now()+8*3600000); return t.getUTCFullYear()+'/'+(t.getUTCMonth()+1)+'/'+t.getUTCDate(); }
+  function normTxt(s){ return String(s||'').toLowerCase().replace(/[’‘]/g,"'").replace(/[^a-z' ]/g,' ').replace(/\s+/g,' ').trim(); }
+  function normSet(s){ return String(s||'').toUpperCase().replace(/[^A-F]/g,'').split('').filter(function(c,i,a){ return a.indexOf(c)===i; }).sort().join(''); }
+  var cur=null;
+  function paper(){ for(var i=0;i<P.length;i++) if(P[i].id===cur) return P[i]; return P[0]; }
+  function st(id){ if(!S.p[id]) S.p[id]={a:{},mix:{},tr:['',''],es:'',self:{},done:false}; return S.p[id]; }
+  function allMC(p){
+    var list=[];
+    p.vocab.forEach(function(q){ list.push({n:q.n,a:q.a,pt:1,sec:'詞彙題'}); });
+    p.cloze.forEach(function(c){ c.qs.forEach(function(q){ list.push({n:q.n,a:q.a,pt:1,sec:'綜合測驗'}); }); });
+    p.fill.key.forEach(function(k,i){ list.push({n:21+i,a:k,pt:1,sec:'文意選填'}); });
+    p.struct.key.forEach(function(k,i){ list.push({n:31+i,a:k,pt:2,sec:'篇章結構'}); });
+    p.reading.forEach(function(r){ r.qs.forEach(function(q){ list.push({n:q.n,a:q.a,pt:2,sec:'閱讀測驗'}); }); });
+    return list;
+  }
+  function keyOf(p,n){ var l=allMC(p); for(var i=0;i<l.length;i++) if(l[i].n===n) return l[i].a; }
+  /* ---------- rendering ---------- */
+  function exBox(r,n,a,ex){
+    if(!r.done) return '';
+    var mine=r.a[n], ok=mine===a;
+    return '<div class="ex"><span class="vd '+(ok?'good':'bad')+'">'+(ok?'✓ 答對':(mine?'✗ 你選 '+mine:'✗ 沒作答')+'・正解 '+a)+'</span>'+esc(ex)+'</div>';
+  }
+  function optBtns(r,n,opts,a,full){
+    var h='<div class="opt-list">';
+    opts.forEach(function(o,i){
+      var L='ABCD'[i], cls='opt-btn';
+      if(r.done){ if(L===a) cls+=' right'; else if(L===r.a[n]) cls+=' wrong'; }
+      h+='<button type="button" class="'+cls+'" data-n="'+n+'" data-o="'+L+'" aria-pressed="'+(r.a[n]===L)+'"'+(r.done?' disabled':'')+'><b>('+L+')</b>'+esc(o)+'</button>';
+    });
+    return h+'</div>';
+  }
+  function letterRow(r,n,letters,a){
+    var h='<div class="pp-row"><span class="pp-n">'+n+'</span>';
+    for(var i=0;i<letters.length;i++){
+      var o=letters[i], cls='pp-o';
+      if(r.done){ if(o===a) cls+=' right'; else if(o===r.a[n]) cls+=' wrong'; }
+      h+='<button type="button" class="'+cls+'" data-n="'+n+'" data-o="'+o+'" aria-pressed="'+(r.a[n]===o)+'"'+(r.done?' disabled':'')+'>'+o+'</button>';
+    }
+    return h+'</div>';
+  }
+  function render(){
+    var p=paper(), r=st(p.id), h='';
+    h+='<span class="part-kicker">'+esc(p.title)+'・'+esc(p.theme)+'</span><h2>'+esc(p.title)+'</h2>';
+    h+='<p>選擇題 62 分＋混合題 10 分＋中譯英 8 分＋作文 20 分＝100 分。</p>';
+    if(r.done) h+=scoreHtml(p);
+    // 詞彙
+    h+='<div class="pp-sec"><h3>第壹部分　一、詞彙題<span>第 1–10 題・每題 1 分</span></h3>';
+    p.vocab.forEach(function(q){ h+='<div class="qcard"><div class="qhead"><span class="qnum">'+q.n+'.</span><span class="en">'+esc(q.q)+'</span></div>'+optBtns(r,q.n,q.o,q.a)+exBox(r,q.n,q.a,q.ex)+'</div>'; });
+    h+='</div>';
+    // 綜合
+    h+='<div class="pp-sec"><h3>二、綜合測驗<span>第 11–20 題・每題 1 分</span></h3>';
+    p.cloze.forEach(function(c){
+      h+='<div class="passage">'+paras(c.text)+'</div>';
+      c.qs.forEach(function(q){ h+='<div class="q-mini"><span class="qnum">'+q.n+'.</span>'+optBtns(r,q.n,q.o,q.a)+exBox(r,q.n,q.a,q.ex)+'</div>'; });
+    });
+    h+='</div>';
+    // 文意選填
+    h+='<div class="pp-sec"><h3>三、文意選填<span>第 21–30 題・每題 1 分</span></h3><div class="passage">'+paras(p.fill.text)+'</div><div class="optgrid">';
+    p.fill.words.forEach(function(w,i){ h+='<span><b class="mono">('+'ABCDEFGHIJ'[i]+')</b> '+esc(w)+'</span>'; });
+    h+='</div>';
+    p.fill.key.forEach(function(k,i){ var n=21+i; h+=letterRow(r,n,'ABCDEFGHIJ',k)+exBox(r,n,k,p.fill.ex[i]); });
+    h+='</div>';
+    // 篇章
+    h+='<div class="pp-sec"><h3>四、篇章結構<span>第 31–34 題・每題 2 分・五選四</span></h3><div class="passage">'+paras(p.struct.text)+'</div><div class="struct-opts">';
+    p.struct.opts.forEach(function(o,i){ h+='<div><b>('+'ABCDE'[i]+')</b>'+esc(o)+'</div>'; });
+    h+='</div>';
+    p.struct.key.forEach(function(k,i){ var n=31+i; h+=letterRow(r,n,'ABCDE',k)+exBox(r,n,k,p.struct.ex[i]); });
+    if(r.done) h+='<div class="ex">'+esc(p.struct.ex[4])+'</div>';
+    h+='</div>';
+    // 閱讀
+    h+='<div class="pp-sec"><h3>五、閱讀測驗<span>第 35–46 題・每題 2 分</span></h3>';
+    p.reading.forEach(function(rd){
+      var a=rd.qs[0].n, b=rd.qs[rd.qs.length-1].n;
+      h+='<span class="part-kicker">第 '+a+'–'+b+' 題為題組</span><div class="passage">'+(rd.html||paras(rd.text))+'</div>';
+      rd.qs.forEach(function(q){ h+='<div class="qcard"><div class="qhead"><span class="qnum">'+q.n+'.</span><span class="en">'+esc(q.q)+'</span></div>'+optBtns(r,q.n,q.o,q.a)+exBox(r,q.n,q.a,q.ex)+'</div>'; });
+    });
+    h+='</div>';
+    // 混合題
+    var m=p.mixed;
+    h+='<div class="pp-sec"><h3>第貳部分　混合題<span>第 47–50 題・共 10 分</span></h3><div class="passage">'+paras(m.text)+'</div>';
+    if(m.table){
+      h+='<div class="table-wrap"><table><caption style="text-align:left;padding:0.5rem 0.85rem;font-size:0.85rem;color:var(--ink-muted)">'+esc(m.table.caption)+'</caption><thead><tr>'+m.table.head.map(function(x){ return '<th>'+esc(x)+'</th>'; }).join('')+'</tr></thead><tbody>'+m.table.rows.map(function(row){ return '<tr>'+row.map(function(x){ return '<td class="en">'+esc(x)+'</td>'; }).join('')+'</tr>'; }).join('')+'</tbody></table></div>';
+    }
+    [['q47',47,2],['q48',48,2]].forEach(function(t){ h+=mixText(r,m[t[0]],t[1],t[2]); });
+    h+='<div class="qcard"><div class="qhead"><span class="qnum">49.</span><span>'+esc(m.q49.q)+'（4 分；全對 4 分、錯一個選項 2 分）</span></div><div class="opt-list">';
+    var sel=normSet(r.mix[49]);
+    m.q49.o.forEach(function(o,i){
+      var L='ABCDEF'[i], on=sel.indexOf(L)>=0, cls='opt-btn';
+      if(r.done){ var inKey=m.q49.a.indexOf(L)>=0; if(inKey) cls+=' right'; else if(on) cls+=' wrong'; }
+      h+='<button type="button" class="'+cls+'" data-m49="'+L+'" aria-pressed="'+on+'"'+(r.done?' disabled':'')+'><b>('+L+')</b>'+esc(o)+'</button>';
+    });
+    h+='</div>';
+    if(r.done) h+='<div class="ex"><span class="vd '+(r.mixPts[49]===4?'good':'bad')+'">'+r.mixPts[49]+' / 4 分・正解 '+m.q49.a+'</span>'+esc(m.q49.ex)+'</div>';
+    h+='</div>'+mixText(r,m.q50,50,2)+'</div>';
+    // 中譯英
+    h+='<div class="pp-sec"><h3>第參部分　一、中譯英<span>共 8 分・每題 4 分</span></h3>';
+    p.trans.forEach(function(t,i){
+      h+='<div class="qcard"><div class="qhead"><span class="qnum">'+(i+1)+'.</span><span>'+esc(t.zh)+'</span></div><textarea class="ans-in" rows="3" data-tr="'+i+'" placeholder="寫下你的英文翻譯">'+esc(r.tr[i])+'</textarea>';
+      if(r.done) h+='<div class="ex"><b>參考答案</b>'+t.ref.map(function(x){ return '<div class="ref">• '+esc(x)+'</div>'; }).join('')+'<div style="margin-top:0.3rem">重點：'+esc(t.tips)+'</div></div>';
+      h+='</div>';
+    });
+    h+='</div>';
+    // 作文
+    var e=p.essay;
+    h+='<div class="pp-sec"><h3>二、英文作文<span>20 分・至少 120 字</span></h3><div class="prompt"><span class="label">提示</span>'+esc(e.prompt)+'</div>';
+    if(e.chart){ var mx=Math.max.apply(null,e.chart.map(function(c){ return c[1]; }));
+      h+='<div class="note"><b>'+esc(e.chartTitle)+'</b><div class="bars" style="margin-top:0.5rem">'+e.chart.map(function(c){ return '<div class="bar"><span>'+esc(c[0])+'</span><i style="width:'+(c[1]/mx*100)+'%"></i><span>'+c[1]+'%</span></div>'; }).join('')+'</div></div>'; }
+    if(e.panels) h+='<div class="panels">'+e.panels.map(function(x,i){ return '<div class="panel"><b>圖 '+(i+1)+'</b>'+esc(x.replace(/^圖.：/,''))+'</div>'; }).join('')+'</div>';
+    h+='<div class="draft"><textarea data-es="1" placeholder="在這裡打草稿或謄寫作文">'+esc(r.es)+'</textarea><div class="meters"><span class="meter" id="mpWc">0 字</span></div></div>';
+    h+='<details'+(r.done?' open':'')+'><summary>寫作提示與高分要點（建議寫完再看）</summary><ul class="clean ans">'+e.tips.map(function(x){ return '<li>'+esc(x)+'</li>'; }).join('')+'</ul></details>';
+    h+='</div>';
+    h+='<p class="pp-warn" id="mpWarn" hidden></p>';
+    h+= r.done ? '<button class="pp-go ghost" type="button" id="mpRedo">清除這份的作答，重新寫</button>' : '<button class="pp-go" type="button" id="mpGrade">交卷：對答案、算分數</button>';
+    $('mpMain').innerHTML=h;
+    bind(p,r); wc();
+  }
+  function mixText(r,q,n,pt){
+    var h='<div class="qcard"><div class="qhead"><span class="qnum">'+n+'.</span><span>'+esc(q.q)+'（'+pt+' 分）</span></div><input class="pp-in" data-mt="'+n+'" value="'+esc(r.mix[n]||'')+'" autocomplete="off" autocapitalize="off" spellcheck="false"'+(r.done?' disabled':'')+'>';
+    if(r.done){ var ok=r.mixPts[n]===pt; h+='<div class="ex"><span class="vd '+(ok?'good':'bad')+'">'+(ok?'✓ ':'✗ ')+r.mixPts[n]+' / '+pt+' 分</span>參考答案：'+esc(q.ref)+(ok?'':'（若你的答案意思正確、只是寫法不同，可在上方自行調整混合題分數）')+'</div>'; }
+    return h+'</div>';
+  }
+  function wc(){ var t=document.querySelector('[data-es]'), m=$('mpWc'); if(!t||!m) return; var n=(t.value.match(/[A-Za-z]+(?:['’-][A-Za-z]+)*/g)||[]).length; m.textContent=n+' 字'; m.className='meter '+(n>=120?'ok':(n>=80?'warn':'')); }
+  function bind(p,r){
+    var root=$('mpMain');
+    root.querySelectorAll('[data-n][data-o]').forEach(function(b){ b.addEventListener('click',function(){
+      var n=b.getAttribute('data-n'), o=b.getAttribute('data-o');
+      if(r.a[n]===o) delete r.a[n]; else r.a[n]=o; save();
+      root.querySelectorAll('[data-n="'+n+'"][data-o]').forEach(function(c){ c.setAttribute('aria-pressed', r.a[n]===c.getAttribute('data-o')?'true':'false'); });
+    }); });
+    root.querySelectorAll('[data-m49]').forEach(function(b){ b.addEventListener('click',function(){
+      var L=b.getAttribute('data-m49'), s=normSet(r.mix[49]);
+      s = s.indexOf(L)>=0 ? s.replace(L,'') : s+L; r.mix[49]=normSet(s); save();
+      b.setAttribute('aria-pressed', r.mix[49].indexOf(L)>=0?'true':'false');
+    }); });
+    root.querySelectorAll('[data-mt]').forEach(function(inp){ inp.addEventListener('input',function(){ r.mix[inp.getAttribute('data-mt')]=inp.value; save(); }); });
+    root.querySelectorAll('[data-tr]').forEach(function(t){ t.addEventListener('input',function(){ r.tr[+t.getAttribute('data-tr')]=t.value; save(); }); });
+    var es=root.querySelector('[data-es]'); if(es) es.addEventListener('input',function(){ r.es=es.value; save(); wc(); });
+    if($('mpGrade')) $('mpGrade').addEventListener('click',function(){ grade(p); });
+    if($('mpRedo')) $('mpRedo').addEventListener('click',function(){
+      if(!r.confirmRedo){ r.confirmRedo=true; $('mpWarn').hidden=false; $('mpWarn').textContent='再按一次就會清除'+p.title+'的作答和成績。'; return; }
+      delete S.p[p.id]; save(); paint(); render(); hist();
+    });
+    root.querySelectorAll('[data-self]').forEach(function(inp){ inp.addEventListener('input',function(){
+      var k=inp.getAttribute('data-self'), v=parseFloat(inp.value), mx=+inp.getAttribute('max');
+      if(isNaN(v)) delete r.self[k]; else r.self[k]=Math.max(0,Math.min(mx,v));
+      save(); $('mpTotal').textContent=total(p.id); hist(); paint();
+    }); });
+  }
+  function mixScore(r){ return r.self.mix!==undefined ? r.self.mix : (r.mixAuto||0); }
+  function total(id){ var r=st(id); return Math.round(((r.mc||0)+mixScore(r)+(r.self.tr||0)+(r.self.es||0))*10)/10; }
+  function scoreHtml(p){
+    var r=st(p.id);
+    return '<div class="pp-score"><div><span class="big">'+r.mc+'</span> / 62 分（選擇題）・混合題自動批改 '+r.mixAuto+' / 10</div>'+
+      '<div class="table-wrap"><table><thead><tr><th>大題</th><th>答對</th><th>得分</th></tr></thead><tbody>'+
+      r.bySec.map(function(s){ return '<tr><td>'+s.name+'</td><td class="mono">'+s.ok+' / '+s.n+'</td><td class="mono">'+s.pts+' / '+s.max+'</td></tr>'; }).join('')+'</tbody></table></div>'+
+      '<div class="pp-self">'+
+      '<label>混合題分數（可調整，滿分 10）<input type="number" min="0" max="10" step="0.5" data-self="mix" value="'+mixScore(r)+'"></label>'+
+      '<label>中譯英自評（滿分 8）<input type="number" min="0" max="8" step="0.5" data-self="tr" value="'+(r.self.tr!==undefined?r.self.tr:'')+'"></label>'+
+      '<label>作文自評（滿分 20）<input type="number" min="0" max="20" step="0.5" data-self="es" value="'+(r.self.es!==undefined?r.self.es:'')+'"></label></div>'+
+      '<div>總分：<b class="mono" id="mpTotal">'+total(p.id)+'</b> / 100'+(r.used?'・作答時間 '+r.used:'')+'</div></div>';
+  }
+  function grade(p){
+    var r=st(p.id), list=allMC(p), miss=list.filter(function(q){ return !r.a[q.n]; }).map(function(q){ return q.n; });
+    if(miss.length && !r.warned){ r.warned=true; $('mpWarn').hidden=false; $('mpWarn').textContent='還有 '+miss.length+' 題選擇題沒填（第 '+miss.slice(0,12).join('、')+(miss.length>12?'…':'')+' 題）。補完再交卷，或再按一次直接批改，沒填的算錯。'; return; }
+    var secs={}, order=[], mc=0;
+    list.forEach(function(q){ if(!secs[q.sec]){ secs[q.sec]={name:q.sec,ok:0,n:0,pts:0,max:0}; order.push(q.sec); } var s=secs[q.sec]; s.n++; s.max+=q.pt; if(r.a[q.n]===q.a){ s.ok++; s.pts+=q.pt; mc+=q.pt; } });
+    var m=p.mixed, pts={};
+    [['q47',47,2],['q48',48,2],['q50',50,2]].forEach(function(t){ var v=normTxt(r.mix[t[1]]); pts[t[1]] = (v && m[t[0]].ans.some(function(a){ return normTxt(a)===v; })) ? t[2] : 0; });
+    var mine=normSet(r.mix[49]), key=m.q49.a, err=0;
+    'ABCDEF'.split('').forEach(function(L){ if((mine.indexOf(L)>=0)!==(key.indexOf(L)>=0)) err++; });
+    pts[49]= !mine ? 0 : (err===0?4:(err===1?2:0));
+    r.mixPts=pts; r.mixAuto=pts[47]+pts[48]+pts[49]+pts[50];
+    r.mc=mc; r.bySec=order.map(function(k){ return secs[k]; }); r.done=true; r.date=todayStr(); delete r.warned;
+    if(S.timer && S.timer.id===p.id){ var u=Math.round((Date.now()-S.timer.t0)/60000); r.used=u+' 分鐘'; S.timer=null; }
+    save(); paint(); render(); hist(); tick(); $('mpMain').scrollIntoView({block:'start'});
+  }
+  function hist(){
+    var rows=P.filter(function(p){ return S.p[p.id] && S.p[p.id].done; }).map(function(p){
+      var r=S.p[p.id]; return '<tr><td><a href="#'+p.id+'">'+esc(p.title)+'</a></td><td class="mono">'+r.mc+' / 62</td><td class="mono">'+mixScore(r)+' / 10</td><td class="mono">'+total(p.id)+' / 100</td><td class="mono">'+(r.date||'')+'</td></tr>';
+    }).join('');
+    $('mpHist').innerHTML=rows||'<tr><td colspan="5">還沒有交卷的試卷。</td></tr>';
+  }
+  function paint(){
+    $('mpPick').innerHTML=P.map(function(p){ var r=S.p[p.id], sc=(r&&r.done)?'<small>'+total(p.id)+'分</small>':'';
+      return '<button class="pp-y" type="button" data-p="'+p.id+'" aria-pressed="'+(p.id===cur)+'">'+esc(p.title)+sc+'</button>'; }).join('');
+    $('mpPick').querySelectorAll('[data-p]').forEach(function(b){ b.addEventListener('click',function(){ location.hash='#'+b.getAttribute('data-p'); }); });
+  }
+  /* ---------- timer ---------- */
+  var iv=null;
+  function tick(){
+    var el=$('mpTimer'), btn=$('mpTimerBtn'), note=$('mpTimerNote');
+    if(!S.timer || S.timer.id!==cur){ el.textContent='100:00'; el.className='timer mono'; btn.textContent='開始計時'; note.textContent=S.timer?('正在計時：'+S.timer.id+' 卷'):''; if(iv){ clearInterval(iv); iv=null; } return; }
+    var left=Math.round((S.timer.t0+100*60000-Date.now())/1000), neg=left<0, a=Math.abs(left);
+    el.textContent=(neg?'-':'')+Math.floor(a/60)+':'+('0'+a%60).slice(-2); el.className='timer mono'+(neg?' late':'');
+    btn.textContent='取消計時'; note.textContent=neg?'時間到！請停筆交卷':'交卷時自動停止';
+    if(!iv) iv=setInterval(tick,1000);
+  }
+  $('mpTimerBtn').addEventListener('click',function(){
+    if(S.timer && S.timer.id===cur) S.timer=null; else S.timer={id:cur,t0:Date.now()};
+    save(); if(iv){ clearInterval(iv); iv=null; } tick();
+  });
+  function route(){
+    var m=(location.hash||'').match(/^#([A-Z])$/), ok=m && P.some(function(p){ return p.id===m[1]; });
+    cur= ok ? m[1] : (cur||P[0].id);
+    paint(); render(); hist(); if(iv){ clearInterval(iv); iv=null; } tick();
+  }
+  window.addEventListener('hashchange',function(){ route(); $('mpMain').scrollIntoView({block:'start'}); });
+  route();
+})();
+</script>
+</body>
+</html>
