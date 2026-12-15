@@ -417,6 +417,7 @@
     var p=paper(), r=st(p.id), h='';
     h+='<span class="part-kicker">'+esc(p.title)+'・'+esc(p.theme)+'</span><h2>'+esc(p.title)+'</h2>';
     h+='<p>選擇題 62 分＋混合題 10 分＋中譯英 8 分＋作文 20 分＝100 分。</p>';
+    if(p.pdf) h+='<p><a href="'+esc(p.pdf)+'" target="_blank" rel="noopener">列印版 PDF（A4，最後三頁是答案與解析）</a></p>';
     if(r.done) h+=scoreHtml(p);
     // 詞彙
     h+='<div class="pp-sec"><h3>第壹部分　一、詞彙題<span>第 1–10 題・每題 1 分</span></h3>';
