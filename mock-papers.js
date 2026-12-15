@@ -1689,5 +1689,1087 @@ window.MOCK_PAPERS = [
     "ref": "parents' work schedules／school bus routes／after-school activities（任一）"
    }
   }
+ },
+ {
+  "id": "E",
+  "title": "進階卷 E",
+  "theme": "金繕・氣泡紙・IKEA 效應・日光節約時間・鄧巴數字・鬱金香狂熱・台灣黑熊・微習慣",
+  "fill": {
+   "text": "Why do people often love a slightly uneven bookshelf they built themselves more than a perfect one bought ready-made? Psychologists call this the IKEA effect, named after the Swedish furniture company famous for selling products that customers must {{21}} at home.\n\nIn a well-known study published in 2011, researchers asked participants to fold paper animals by following simple instructions. Afterward, the participants were asked how much they would pay for their own rather {{22}} creations. On average, they offered nearly five times as much as people who had not made them. Even more {{23}}, they expected others to value their amateur work almost as highly as pieces made by experts.\n\nThe effect, however, has its {{24}}. When participants were given instructions so difficult that they could not finish the task, the extra value they placed on their work {{25}}. In other words, effort alone is not enough; what matters is the sense of {{26}} that comes from completing a project successfully.\n\nBusinesses have long understood this. In the 1950s, sales of instant cake mix were said to {{27}} after companies began asking home cooks to add a fresh egg themselves—a small step that made the cake feel like their own. Today, many companies {{28}} customers to design their own sneakers or choose every ingredient in their salads, hoping that this personal {{29}} will make them more attached to the product. The same lesson may apply at work: managers who let employees shape their own projects may find their teams far more {{30}}.",
+   "words": [
+    "vanished",
+    "clumsy",
+    "motivated",
+    "assemble",
+    "involvement",
+    "surprising",
+    "invite",
+    "limits",
+    "soar",
+    "accomplishment"
+   ],
+   "key": [
+    "D",
+    "B",
+    "F",
+    "H",
+    "A",
+    "J",
+    "I",
+    "G",
+    "E",
+    "C"
+   ],
+   "ex": [
+    "must + 原形動詞；IKEA 家具要顧客回家自己「組裝」→ assemble。",
+    "their own rather ____ creations，副詞 rather 後接修飾名詞的形容詞；外行人折的紙動物「笨拙、粗糙的」→ clumsy。",
+    "Even more ____, 句首省略的形容詞（= What is even more surprising）→ surprising。",
+    "has its ____，限定詞 its 後接名詞；下文說明效應「有其限度」→ limits（固定說法 has its limits）。",
+    "主詞 the extra value…，句子缺動詞且為過去式；做不完時加值「消失了」→ vanished。",
+    "the sense of ____ that comes from completing a project successfully 成功完成帶來的「成就感」→ accomplishment。",
+    "were said to + 原形動詞；加蛋讓顧客有參與感，銷量「暴增」→ soar。",
+    "many companies ____ customers to V，invite sb to V 邀請某人做某事 → invite。",
+    "this personal ____，形容詞後接名詞；讓顧客自己設計的「參與」→ involvement。",
+    "far more ____，修飾 teams 的形容詞；能自己決定專案的員工更「有動力」→ motivated。"
+   ]
+  },
+  "struct": {
+   "text": "Twice a year, people in many countries change their clocks by one hour, losing an hour of sleep in spring and getting it back in autumn. Most of them never stop to ask why. {{31}}\n\nThe idea is often credited to Benjamin Franklin, who in 1784 wrote that Parisians could save a great deal of money on candles simply by getting out of bed earlier. Franklin, however, was only joking. {{32}} It was not until World War I that Germany became one of the first countries to put the system into practice across the whole country, hoping to save the coal needed for the war.\n\nOther countries soon followed, and after the war many of them kept the practice. People in favor of it argued that longer evening daylight encouraged people to shop, play sports, and spend more time outdoors. {{33}} Studies have linked the spring change to a short-term rise in heart attacks and traffic accidents, as people struggle to adjust to the lost hour of sleep.\n\nIn recent years, the debate has grown louder. The European Parliament voted in 2019 to end the clock changes, but member states have yet to agree on how to do it. {{34}} Taiwan itself tried daylight saving time several times between 1945 and 1979 before giving it up for good.",
+   "opts": [
+    "The first serious proposal came more than a century later from George Hudson, a New Zealand insect collector who wanted more hours of light after work.",
+    "Yet the custom has a fairly short history, and its benefits are still hotly debated.",
+    "Critics, however, have long questioned whether these benefits are worth the costs.",
+    "Meanwhile, many tropical countries have never bothered with it at all, since their days are roughly the same length all year round.",
+    "Modern clocks, by contrast, can keep time to within a fraction of a second."
+   ],
+   "key": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "ex": [
+    "第一段說大家從不問「為什麼」，(B) 帶出主題：這個習慣歷史其實不長，好處也仍有爭議，正好預告後三段的內容。",
+    "前句說 Franklin 只是開玩笑，(A) 接著說「真正」的提案晚了一百多年才出現；後句 It was not until World War I… 繼續交代實施的時間。",
+    "前句是支持者的理由，(C) 以 however 轉折為批評者的質疑；後句的心臟病、車禍研究就是批評的證據（the costs）。",
+    "前句說歐盟還沒決定怎麼廢除，(D) Meanwhile 補充赤道附近的地方根本不實施；後句再以台灣曾實施又放棄收尾。",
+    "(E) 多出的選項：時鐘的精準度和日光節約時間的歷史與爭議無關；by contrast 也找不到對比的對象。"
+   ]
+  },
+  "trans": [
+   {
+    "zh": "近年來，越來越多年輕人選擇購買二手商品，不僅可以省錢，也能減少浪費。",
+    "ref": [
+     "In recent years, more and more young people have chosen to buy secondhand goods, which not only saves money but also reduces waste.",
+     "Recently, an increasing number of young people have been buying used products, since doing so can not only save money but also cut down on waste."
+    ],
+    "tips": "In recent years 搭配現在完成式；more and more／an increasing number of + 複數名詞；not only A but also B（A、B 詞性要對稱）；非限定 which 指前面整件事。"
+   },
+   {
+    "zh": "然而，有些人仍然擔心二手商品的品質，因此在購買之前最好仔細檢查。",
+    "ref": [
+     "However, some people are still worried about the quality of secondhand goods, so it is best to check them carefully before buying them.",
+     "Nevertheless, some people remain concerned about the quality of used items; therefore, they had better examine them closely before making a purchase."
+    ],
+    "tips": "be worried／concerned about…；it is best to V／had better V；before + V-ing；therefore 是副詞，前面要用分號或句點。"
+   }
+  ],
+  "essay": {
+   "prompt": "人們常說，自己動手完成的東西特別有價值。請寫一篇英文作文，文長至少 120 個單詞，文分兩段。第一段描述一件你自己動手完成的作品或事情（例如做一道菜、組裝家具、手作一份禮物），說明過程以及你遇到的困難；第二段說明完成之後你的感受，以及這次經驗讓你學到了什麼。",
+   "tips": [
+    "第一段要「具體」：做了什麼、用了哪些材料或步驟、卡在哪一個環節、怎麼解決。一個失敗後重來的小插曲，比一長串形容詞更能拿內容分。",
+    "第二段先寫完成當下的感受（驕傲、鬆一口氣、意外地喜歡），再寫學到的事，最好連到更大的道理：例如努力的過程本身就有價值、不完美也可以被珍惜。",
+    "可以呼應本卷文意選填的 IKEA effect 或綜合測驗的 kintsugi（金繕），但要用自己的經驗說明，不要只重述文章。",
+    "可用句型：It was not until… that I realized…／What made it special was…／Looking back, I…／Not only did I…, but I also…"
+   ]
+  },
+  "vocab": [
+   {
+    "n": 1,
+    "q": "The speaker was so ____ that even students who had no interest in politics found themselves hanging on her every word.",
+    "o": [
+     "eloquent",
+     "tentative",
+     "hostile",
+     "tedious"
+    ],
+    "a": "A",
+    "ex": "eloquent 口才好的、有說服力的；hang on one's every word 專心聽每一個字。tedious 冗長乏味的（相反）；tentative 暫時的、不確定的；hostile 有敵意的。"
+   },
+   {
+    "n": 2,
+    "q": "Rescue teams worked through the night to ____ the forest fire before strong winds could carry it toward the village.",
+    "o": [
+     "kindle",
+     "provoke",
+     "suppress",
+     "suspend"
+    ],
+    "a": "C",
+    "ex": "suppress 壓制、撲滅（火勢、叛亂）。kindle 點燃（相反，最容易誤選）；provoke 激起；suspend 暫停。"
+   },
+   {
+    "n": 3,
+    "q": "For years the company refused to ____ that its product had caused any harm, but it finally admitted the problem after a series of lawsuits.",
+    "o": [
+     "exaggerate",
+     "postpone",
+     "cultivate",
+     "acknowledge"
+    ],
+    "a": "D",
+    "ex": "acknowledge 承認；後半句 finally admitted 是同義線索。exaggerate 誇大；postpone 延後；cultivate 培養。"
+   },
+   {
+    "n": 4,
+    "q": "The fake painting is ____ identical to the original; only experts using special equipment can tell the two apart.",
+    "o": [
+     "virtually",
+     "deliberately",
+     "cautiously",
+     "reluctantly"
+    ],
+    "a": "A",
+    "ex": "virtually 幾乎、實際上（= almost）；virtually identical 幾乎一模一樣。deliberately 故意地；reluctantly 不情願地；cautiously 謹慎地。"
+   },
+   {
+    "n": 5,
+    "q": "The animal shelter receives no money from the government and depends entirely on ____ from the public.",
+    "o": [
+     "mortgages",
+     "verdicts",
+     "donations",
+     "subsidies"
+    ],
+    "a": "C",
+    "ex": "donation 捐款。subsidy 是「政府」補助，和前半句 no money from the government 矛盾；verdict 判決；mortgage 房屋貸款。"
+   },
+   {
+    "n": 6,
+    "q": "Without ____ proof that the suspect was at the scene, the police had no choice but to release him.",
+    "o": [
+     "superficial",
+     "concrete",
+     "trivial",
+     "abstract"
+    ],
+    "a": "B",
+    "ex": "concrete proof 具體、確實的證據。abstract 抽象的（concrete 的反義字）；superficial 表面的；trivial 瑣碎的。"
+   },
+   {
+    "n": 7,
+    "q": "Long after the guests had left, the smell of grilled fish continued to ____ in the small apartment.",
+    "o": [
+     "thrive",
+     "linger",
+     "scramble",
+     "stroll"
+    ],
+    "a": "B",
+    "ex": "linger（氣味、感覺）久久不散。stroll 散步；thrive 茁壯；scramble 爬、搶奪。"
+   },
+   {
+    "n": 8,
+    "q": "Hospitals were ____ by the sudden rise in flu cases, and some had to treat patients in the hallways.",
+    "o": [
+     "nominated",
+     "fascinated",
+     "soothed",
+     "overwhelmed"
+    ],
+    "a": "D",
+    "ex": "be overwhelmed by… 被……壓垮、應接不暇；後半句在走廊看病是線索。soothe 安撫；fascinate 使著迷；nominate 提名。"
+   },
+   {
+    "n": 9,
+    "q": "Every investment carries some ____ risk; it is impossible to earn high returns without any chance of losing money.",
+    "o": [
+     "spontaneous",
+     "inherent",
+     "elaborate",
+     "compulsory"
+    ],
+    "a": "B",
+    "ex": "inherent 固有的、與生俱來的；分號後說明風險本來就存在。compulsory 強制的；spontaneous 自發的；elaborate 精心製作的。"
+   },
+   {
+    "n": 10,
+    "q": "Instead of ____ old clothes, more people are now selling them online or turning them into cleaning cloths.",
+    "o": [
+     "stimulating",
+     "discarding",
+     "diminishing",
+     "fortifying"
+    ],
+    "a": "B",
+    "ex": "discard 丟棄；Instead of 與後面的「轉賣、再利用」對比。stimulate 刺激；fortify 強化；diminish 減少。"
+   }
+  ],
+  "cloze": [
+   {
+    "text": "In Japan, when a valuable bowl breaks, its owner does not always throw it away. Instead, the pieces may be joined together with lacquer mixed with powdered gold, a technique known as kintsugi, or \"golden joinery.\" Rather than {{11}} the damage, the repair makes the cracks shine, turning them into the most striking feature of the object.\n\nThe practice is believed to have begun in the late fifteenth century, {{12}} a Japanese ruler sent a broken tea bowl to China to be fixed. It came back held together with ugly metal staples, which {{13}} Japanese artists to look for a more beautiful solution.\n\nToday, kintsugi is valued not only as a craft but also as a way of thinking. It reflects the belief that an object's history, {{14}} its breaks and repairs, is something to be displayed rather than hidden. Many people now apply this idea to their own lives, arguing that our scars and failures are {{15}} a part of who we are as our successes.",
+    "qs": [
+     {
+      "n": 11,
+      "o": [
+       "predicting",
+       "repeating",
+       "exposing",
+       "disguising"
+      ],
+      "a": "D",
+      "ex": "Rather than disguising the damage 不是去掩飾損傷，而是讓裂痕發亮。exposing 揭露，與後半句同方向，放在 Rather than 後面意思矛盾。"
+     },
+     {
+      "n": 12,
+      "o": [
+       "when",
+       "which",
+       "that",
+       "where"
+      ],
+      "a": "A",
+      "ex": "先行詞 the late fifteenth century 是時間，後面句子完整（主詞 a Japanese ruler、動詞 sent 都有）→ 關係副詞 when。"
+     },
+     {
+      "n": 13,
+      "o": [
+       "prompted",
+       "prevented",
+       "prohibited",
+       "protected"
+      ],
+      "a": "A",
+      "ex": "prompt sb to V 促使某人去做。prevent／prohibit 要用 from V-ing，且意思相反；protect 不接 to V。"
+     },
+     {
+      "n": 14,
+      "o": [
+       "included",
+       "includes",
+       "to include",
+       "including"
+      ],
+      "a": "D",
+      "ex": "including + N 包括……，介系詞用法，插在主詞 history 與動詞 is 之間。"
+     },
+     {
+      "n": 15,
+      "o": [
+       "as much",
+       "too much",
+       "as many",
+       "so many"
+      ],
+      "a": "A",
+      "ex": "be as much a part of A as B 和 B 一樣是 A 的一部分；a part 是單數，所以用 much 不用 many，並和後面的 as 呼應。"
+     }
+    ]
+   },
+   {
+    "text": "In 1957, two American engineers, Alfred Fielding and Marc Chavannes, sealed two plastic shower curtains together in a garage, hoping to create a new kind of wallpaper. The product was a {{16}} failure: few people wanted to cover their walls with plastic bubbles. The inventors then tried to sell it as a material for greenhouses, but that idea did not {{17}} either.\n\nThe breakthrough came in 1960, when IBM launched a new computer and needed a way to protect it during shipping. The bubbles, it {{18}}, were perfect for the job. Fielding and Chavannes' company soon became a major supplier of packaging, and bubble wrap has been used to protect fragile goods {{19}}.\n\nIronically, many people today value bubble wrap less for what it protects than for the pleasure of popping it. The company even celebrates \"Bubble Wrap Appreciation Day\" every January. In short, {{20}} began as a failed wallpaper has become one of the most familiar materials in the world.",
+    "qs": [
+     {
+      "n": 16,
+      "o": [
+       "voluntary",
+       "mutual",
+       "commercial",
+       "residential"
+      ],
+      "a": "C",
+      "ex": "a commercial failure 商業上的失敗（賣不出去）。mutual 互相的；voluntary 自願的；residential 住宅的。"
+     },
+     {
+      "n": 17,
+      "o": [
+       "give off",
+       "take off",
+       "put off",
+       "set off"
+      ],
+      "a": "B",
+      "ex": "take off（點子、產品）大受歡迎、起飛。set off 出發；put off 延後；give off 散發。"
+     },
+     {
+      "n": 18,
+      "o": [
+       "made up",
+       "turned out",
+       "came about",
+       "broke out"
+      ],
+      "a": "B",
+      "ex": "it turned out（that）… 結果發現……，此處是插入語。come about 發生；break out 爆發；make up 編造、組成。"
+     },
+     {
+      "n": 19,
+      "o": [
+       "long before",
+       "in advance",
+       "ever since",
+       "by then"
+      ],
+      "a": "C",
+      "ex": "現在完成式 has been used 搭配 ever since（從那時起一直）。long before 早在……之前；by then 到那時為止；in advance 事先。"
+     },
+     {
+      "n": 20,
+      "o": [
+       "that",
+       "it",
+       "which",
+       "what"
+      ],
+      "a": "D",
+      "ex": "____ began as a failed wallpaper 是整個名詞子句當主詞，缺主詞又沒有先行詞 → what（= the thing that）。"
+     }
+    ]
+   }
+  ],
+  "reading": [
+   {
+    "qs": [
+     {
+      "n": 35,
+      "q": "What is the passage mainly about?",
+      "o": [
+       "A theory about how many relationships a person can maintain, and the debate around it.",
+       "The best way for companies to organize their offices.",
+       "Why people should spend less time on social media.",
+       "How monkeys and apes form friendships in the wild."
+      ],
+      "a": "A",
+      "ex": "全文介紹 Dunbar's number 的由來、分層概念、學界的質疑與實際應用。(B)(D) 只是文中提到的細節。"
+     },
+     {
+      "n": 36,
+      "q": "The phrase \"keep track of\" in the second paragraph is closest in meaning to ____.",
+      "o": [
+       "write down and publish",
+       "search for and replace",
+       "remember and pay attention to",
+       "compete with and defeat"
+      ],
+      "a": "C",
+      "ex": "keep track of 掌握、記住（人或事的近況）；大腦能「維持、記住」約 150 段關係。"
+     },
+     {
+      "n": 37,
+      "q": "Which of the following is NOT mentioned as evidence that Dunbar found for his number?",
+      "o": [
+       "The basic units of some armies.",
+       "The size of hunter-gatherer communities.",
+       "The number of friends people have on social media.",
+       "The size of early farming villages."
+      ],
+      "a": "C",
+      "ex": "第二段列出狩獵採集社群、早期農村、軍隊基本單位。社群媒體的好友數在第一段是拿來對照的例子，不是證據。"
+     },
+     {
+      "n": 38,
+      "q": "Which of the following best describes the author's attitude toward Dunbar's number?",
+      "o": [
+       "Interested, but aware that the exact figure is questioned.",
+       "Not interested, since the idea has no practical use.",
+       "Strongly opposed to the idea because of the 2021 study.",
+       "Completely convinced that the figure is scientifically proven."
+      ],
+      "a": "A",
+      "ex": "作者介紹其價值（has proved useful），也提到 2021 年的質疑，結尾 Whether or not the number is exact… 表示保留但肯定其啟發 → 有興趣但持保留態度。"
+     }
+    ],
+    "text": "How many friends can one person really have? On social media, some users have thousands of \"friends\" or followers. According to British researcher Robin Dunbar, however, the human brain can handle only about 150 meaningful relationships at a time. This figure, now known as Dunbar's number, has become one of the most widely discussed ideas in the study of human social life. After all, most of us could not name all of our online contacts, let alone share our worries with them.\n\nDunbar arrived at the number in the early 1990s by comparing different kinds of monkeys and apes. He noticed that animals with a larger neocortex, the part of the brain involved in complex thinking, tended to live in larger groups. Based on the size of the human neocortex, he predicted that people should be able to keep track of around 150 relationships. He then looked for evidence in real life and found the number turning up again and again: in the average size of hunter-gatherer communities, in early farming villages, and even in the basic units of some armies.\n\nDunbar also argued that our relationships form layers, like the rings of an onion. At the center are about five close friends we would turn to in a crisis. Around them are roughly 15 good friends, then 50 friends, and finally the 150 people we would not feel awkward about joining for a drink if we happened to run into them at an airport. Each layer requires a different amount of time and emotional energy, which is why the inner circles must remain small. Moving someone into an inner layer usually means spending more time together, while friends drift toward the outer layers, often without anyone noticing, when we stop making the effort.\n\nNot everyone is convinced. In 2021, a team of Swedish researchers looked at the data again using modern statistical methods and concluded that the range of possible group sizes was so wide that no single number could be justified. Dunbar has defended his work, and the debate continues. Still, his idea has proved useful in unexpected places. Some companies, for example, deliberately keep each of their offices to fewer than 150 employees, believing that people work together more smoothly when everyone knows everyone else. Whether or not the number is exact, it reminds us that friendship, like time and money, is a limited resource."
+   },
+   {
+    "qs": [
+     {
+      "n": 39,
+      "q": "According to the passage, why were the most valued tulips rare?",
+      "o": [
+       "They could only grow in the city of Haarlem.",
+       "The Ottoman Empire refused to send any more bulbs to Europe.",
+       "The virus that created their colorful patterns also made them hard to reproduce.",
+       "Traders kept them in the ground and refused to sell them."
+      ],
+      "a": "C",
+      "ex": "第二段：花瓣上的火焰紋是病毒造成的，病毒也讓植株虛弱、難以繁殖，所以稀少。"
+     },
+     {
+      "n": 40,
+      "q": "The phrase \"lose their heads\" in the first paragraph is closest in meaning to ____.",
+      "o": [
+       "become seriously ill",
+       "act without thinking clearly",
+       "give up their jobs",
+       "forget where they live"
+      ],
+      "a": "B",
+      "ex": "lose one's head 失去理智、衝昏頭；泡沫的教訓正是人們為錢失去理智。"
+     },
+     {
+      "n": 41,
+      "q": "Which of the following is true about Charles Mackay?",
+      "o": [
+       "He proved that the Dutch economy was badly damaged.",
+       "He was one of the merchants who lost money in 1637.",
+       "He carefully studied court records from the 1630s.",
+       "His book helped spread a more dramatic version of the story than the facts support."
+      ],
+      "a": "D",
+      "ex": "第三段：Mackay was more interested in telling a good tale than in checking the facts；第四段 Goldgar 的研究推翻了戲劇化的說法。"
+     },
+     {
+      "n": 42,
+      "q": "Which of the following best describes how the passage is organized?",
+      "o": [
+       "Events are presented in reverse order, from today back to 1637.",
+       "The life of a historian is described from childhood to old age.",
+       "Two economic theories are compared, and the better one is chosen.",
+       "A famous story is introduced, its background explained, its dramatic version described, and then challenged by later research."
+      ],
+      "a": "D",
+      "ex": "第一段引出鬱金香狂熱的故事 → 第二段背景 → 第三段崩盤與流傳的戲劇版本 → 第四段現代史學的修正。"
+     }
+    ],
+    "text": "In the winter of 1637, a single tulip bulb in the Netherlands was said to sell for more than ten times the yearly income of a skilled worker. For centuries, this episode, known as tulip mania, has been told as the world's first great financial bubble—a warning about what happens when people lose their heads over money. The story has been told again and again, in schools, books, and newspapers, that few people stop to ask whether it actually happened the way it is usually described.\n\nTulips had arrived in Europe from the Ottoman Empire in the sixteenth century and quickly became a symbol of wealth and good taste. The most valued were bulbs that produced flowers with striking flames of color on their petals. No one knew at the time that these patterns were caused by a virus, which also made the plants weak and hard to reproduce. Because such bulbs were rare, their prices climbed steadily, and by the 1630s traders were buying and selling them not as flowers but as investments, often signing contracts for bulbs that were still in the ground.\n\nThen, in February 1637, the market suddenly collapsed. At an auction in the city of Haarlem, buyers failed to show up, and within days prices had fallen sharply. According to popular accounts, fortunes were lost overnight, desperate investors threw themselves into canals, and the Dutch economy was badly shaken. Much of this colorful story, however, comes from moral booklets written at the time and from a famous 1841 book by the Scottish journalist Charles Mackay, who was more interested in telling a good tale than in checking the facts.\n\nModern historians paint a far calmer picture. After studying court records and contracts, the historian Anne Goldgar found no evidence that anyone had drowned themselves or that the Dutch economy suffered serious damage. Most of the traders were wealthy merchants who could afford their losses, not ordinary families who had risked their savings, and many contracts were simply never carried out. Tulip mania, it seems, was real but small, more like a strange fashion among the rich than a disaster for a whole nation. Yet the legend lives on, repeated whenever the prices of houses, stocks, or digital currencies climb too quickly—perhaps because a dramatic story is easier to remember than a dull truth."
+   },
+   {
+    "qs": [
+     {
+      "n": 43,
+      "q": "Why have few people in Taiwan seen a Formosan black bear in the wild?",
+      "o": [
+       "The bears only come out during the winter months.",
+       "The bears are shy and live mainly in remote, high mountain forests.",
+       "Most of the remaining bears live in zoos.",
+       "Visitors are not allowed to enter any of Taiwan's mountains."
+      ],
+      "a": "B",
+      "ex": "第一段：住在海拔 1,000–3,500 公尺的偏遠山林，而且生性害羞、會避開人。"
+     },
+     {
+      "n": 44,
+      "q": "Which of the following is NOT mentioned as a threat to the bears?",
+      "o": [
+       "Diseases spread by pet dogs.",
+       "Forests being cleared for farms and roads.",
+       "Food left behind by visitors to the mountains.",
+       "Traps set for wild pigs and deer."
+      ],
+      "a": "A",
+      "ex": "第二、三段提到砍伐森林、捕獸夾、遊客留下的食物；沒有提到寵物狗傳染疾病。"
+     },
+     {
+      "n": 45,
+      "q": "What does the sentence \"Once a bear learns to connect humans with an easy meal\" suggest?",
+      "o": [
+       "Bears often attack people who are eating.",
+       "Bears prefer cooked food to food in the wild.",
+       "Bears are able to understand human language.",
+       "Bears may start to see people as a source of food."
+      ],
+      "a": "D",
+      "ex": "connect A with B 把 A 和 B 聯想在一起；熊會把人和「輕鬆得到的食物」連在一起，所以一再回來。"
+     },
+     {
+      "n": 46,
+      "q": "Which of the following would be the best title for the passage?",
+      "o": [
+       "The Best Hiking Trails in Central Taiwan",
+       "How to Hunt Wild Pigs Safely in the Mountains",
+       "Saving Taiwan's Black Bear Means Changing How People Act",
+       "Why Black Bears Make Good Pets"
+      ],
+      "a": "C",
+      "ex": "末段主旨句：protecting the bear means changing human behavior as much as studying the animal itself。"
+     }
+    ],
+    "text": "With a cream-colored V-shaped mark on its chest, the Formosan black bear is Taiwan's largest land animal and one of its most beloved symbols. Yet few people in Taiwan have ever seen one in the wild. Living mostly in remote mountain forests between 1,000 and 3,500 meters above sea level, the bears are shy and avoid humans whenever possible. Most of what is known about them comes from hidden cameras and the marks they leave on trees. Experts estimate that only a few hundred remain, and the species has been officially protected as an endangered animal since 1989.\n\nFor decades, the greatest threats to the bears came from people. Large areas of forest were cleared for farms and roads, cutting the bears' habitat into small pieces. Hunters also set traps meant for wild pigs and deer, and bears that stepped into them often lost toes or even entire paws. Researchers have found that a large share of the bears they captured for study showed injuries from such traps. A bear that loses a paw may survive, but it finds climbing trees and searching for food much harder.\n\nIn recent years, a new problem has appeared. As more and more tourists visit the mountains, bears have begun to show up near trails, camping areas, and farms, attracted by food that people leave behind. Once a bear learns to connect humans with an easy meal, it may return again and again, raising the risk of conflict. In some cases, bears that kept coming back to farms or camping areas have had to be captured and moved far away, which is hard on the animals and does not always solve the problem. For this reason, officials now urge visitors to carry all their trash out of the mountains and to store their food carefully.\n\nWildlife experts believe that protecting the bear means changing human behavior as much as studying the animal itself. Researchers have worked with Indigenous hunting communities to design traps that are less likely to harm bears, and some local programs support farmers who agree not to hurt bears that wander onto their land. Government officials have also drawn up a national plan to reduce conflict between bears and people. Whether these efforts succeed may decide if future generations know the black bear as a living neighbor or only as a picture on a souvenir."
+   }
+  ],
+  "mixed": {
+   "text": "In his 2019 book Tiny Habits, Stanford researcher BJ Fogg argued that the best way to build a new habit is to start ridiculously small—for example, by doing a single sit-up each morning—and to attach it to something you already do every day. Once the tiny action becomes automatic, it can gradually grow into something bigger. We asked readers to share a small habit that has changed their lives.\n\n(A) Amy, nurse: After every night shift, I used to collapse on the couch and scroll through my phone for an hour. Now, the moment I take off my shoes, I do two push-ups. Just two. On good days, two turn into twenty, and I sleep much better than before.\n\n(B) Ben, high school student: I'm terrible at remembering vocabulary, so I stick a note with one new word on my bathroom mirror. Every morning while brushing my teeth, I read it out loud. A year later, I've learned over 300 words without ever sitting down to \"study.\"\n\n(C) Chen, engineer: I wanted to read more, so I promised myself I would read one page before bed. It worked for a month, but then I fell off the wagon when work got busy. What helped me get back on track was to forgive myself instead of giving up altogether.\n\n(D) Dora, retiree: My doctor told me to drink more water. I tied the habit to my morning tea: after I pour the tea, I drink a glass of water first. It takes ten seconds, and now I don't even have to think about it.\n\n(E) Eric, freelance writer: I used to wait for inspiration before I started writing, which meant I hardly wrote at all. Now I write one sentence as soon as I sit down at my desk. Usually one sentence turns into a whole page, and even on bad days I've done something.\n\n(F) Fiona, college student: Last year I tried to run five kilometers a day and quit after a week. This time I began by simply putting on my running shoes after class. Some days I only walk around the block, but on good days I end up running the full five kilometers.\n\nSummary: The readers' experiences suggest that a tiny habit works best when it is {{47}} to an action that a person already does every day, and that {{48}} oneself after a slip is more helpful than giving up.",
+   "q47": {
+    "ans": [
+     "attached",
+     "tied"
+    ],
+    "ref": "attached（引言的 attach）或 tied（D 的 tied）；be attached／tied to… 被連結到……，被動語態要用過去分詞",
+    "q": "請從讀者留言中找出一個單詞（依文法需要做適當字形變化），填入上方摘要（Summary）的空格 47。"
+   },
+   "q48": {
+    "ans": [
+     "forgiving"
+    ],
+    "ref": "forgiving（C 的 forgive；空格在句首當主詞，要用動名詞）",
+    "q": "請從讀者留言中找出一個單詞（依文法需要做適當字形變化），填入上方摘要（Summary）的空格 48。"
+   },
+   "q49": {
+    "q": "From (A) to (F) in the readers' posts above, which ONES describe a tiny habit that sometimes grows into something bigger?",
+    "o": [
+     "Amy, nurse",
+     "Ben, high school student",
+     "Chen, engineer",
+     "Dora, retiree",
+     "Eric, freelance writer",
+     "Fiona, college student"
+    ],
+    "a": "AEF",
+    "ex": "A two turn into twenty；E one sentence turns into a whole page；F 有時跑完整整五公里。B、D 每天的份量沒有變大；C 只說中斷後重新開始。"
+   },
+   "q50": {
+    "q": "Which phrase in the readers' posts means \"stop doing something good that one had been doing regularly\"?",
+    "ans": [
+     "fell off the wagon",
+     "fall off the wagon",
+     "falls off the wagon",
+     "fallen off the wagon"
+    ],
+    "ref": "fell off the wagon（C；fall off the wagon 原指戒酒者破戒，引申為好習慣中斷、故態復萌）"
+   }
+  },
+  "pdf": "mock-pdf/advanced-E.pdf"
+ },
+ {
+  "id": "F",
+  "title": "進階卷 F",
+  "theme": "閏年・魔鬼氈・間隔效應・珍珠奶茶・旁觀者效應・航海家金唱片・達悟飛魚季・空檔年",
+  "fill": {
+   "text": "Most students know this experience well. After staying up all night to study, they manage to {{21}} the test, only to find a week later that they remember almost nothing. In the 1880s, the German psychologist Hermann Ebbinghaus became one of the first scientists to study this problem. Using himself as the subject, he memorized long lists of nonsense syllables and then tested how much he could recall after different lengths of time.\n\nThe results were discouraging. New information {{22}} remarkably fast: within a day, he had forgotten more than half of what he had learned. However, Ebbinghaus also discovered something hopeful. When he went over the same material several times, {{23}} out over a number of days, he remembered it far longer than when he studied it all at once.\n\nLater researchers helped explain why. Every time we make the effort to {{24}} a piece of information from memory, the memory becomes stronger and more {{25}}. This finding, now called the spacing effect, has been confirmed in hundreds of studies. Learners of all ages, from young children to older adults, {{26}} from it.\n\nYet surprisingly few students {{27}} this knowledge when they prepare for exams. Instead of one long session the night before, experts recommend that learners {{28}} new material a day later, then a few days later, and again a week after that. The {{29}} is clear: studying a little at a time, but regularly, is far more {{30}} than cramming.",
+   "words": [
+    "durable",
+    "apply",
+    "faded",
+    "conclusion",
+    "pass",
+    "review",
+    "spread",
+    "effective",
+    "retrieve",
+    "benefit"
+   ],
+   "key": [
+    "E",
+    "C",
+    "G",
+    "I",
+    "A",
+    "J",
+    "B",
+    "F",
+    "D",
+    "H"
+   ],
+   "ex": [
+    "manage to + 原形動詞；熬夜苦讀後「通過」考試，卻一週後全忘 → pass。",
+    "主詞 New information，句子缺過去式動詞；新資訊「消退」得非常快 → faded。",
+    "____ out over a number of days，分詞構句修飾 the same material；材料被「分散」在好幾天裡複習 → spread（spread out 攤開、分散，過去分詞）。",
+    "make the effort to + 原形動詞 + information from memory；從記憶中「提取」資訊 → retrieve。",
+    "stronger and more ____，與 stronger 對等的形容詞；記憶變得更強、更「持久」→ durable。",
+    "主詞 Learners（複數），缺現在式動詞，後接 from it；各年齡層的學習者都「受益」於它 → benefit（benefit from…）。",
+    "few students ____ this knowledge，缺複數動詞、後接受詞；很少學生在準備考試時「應用」這個知識 → apply。",
+    "recommend that + S + (should) 原形動詞；專家建議學習者隔一天、幾天、一週後「複習」→ review。",
+    "The ____ is clear，冠詞後接名詞，引出冒號後的總結 → conclusion。",
+    "far more ____ than cramming，比較級的形容詞；少量但規律地讀書比臨時抱佛腳「有效」得多 → effective。"
+   ]
+  },
+  "struct": {
+   "text": "Few drinks are as closely linked to Taiwan as bubble tea. Sold in shops from Taipei to Toronto, the sweet, milky tea with chewy tapioca balls has become one of the island's best-known symbols around the world. {{31}}\n\nWhat is certain is that the drink grew out of Taiwan's tea shop culture in the 1980s. Until then, most people in Taiwan drank their tea hot, but some shop owners began serving it cold to attract young customers on hot summer days. {{32}} Before long, someone had the idea of adding tapioca balls. Two teahouses, one in Taichung and one in Tainan, both claim to have done it first. They even took their argument to court, but the case ended in 2019 without a clear winner.\n\n{{33}} Taiwanese students and immigrants opened shops in North America and Southeast Asia, and the drink soon won fans who had never been to Taiwan. In recent years, it has become so popular that Taiwan has even begun to celebrate a national bubble tea day.\n\n{{34}} A large cup of bubble tea made with full sugar can contain more sugar than many health experts recommend for an entire day. In response, most shops now let customers choose how sweet they want their drink, from \"full sugar\" to \"no sugar,\" and many people have learned to order theirs half sweet.",
+   "opts": [
+    "Exactly where it was invented, however, is still a matter of dispute.",
+    "Shaking the cold tea with ice in a metal container gave it a thick layer of foam, and the new drink quickly became a hit.",
+    "From the 1990s on, bubble tea began to spread overseas.",
+    "Such success, however, has also raised concerns about health.",
+    "Tea leaves must be picked by hand so that they keep their shape and taste."
+   ],
+   "key": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ex": [
+    "前句說珍奶已是台灣的代表，(A) 以 however 轉折：發明地點仍有爭議；第二段開頭 What is certain is… 正好接著說「確定的是」什麼，並在段末交代兩家店的官司。",
+    "前句說店家開始賣冰的茶，(B) 說明用容器加冰搖出泡沫、新飲料大受歡迎（泡沫紅茶）；後句 Before long… adding tapioca balls 再加入粉圓。",
+    "第三段整段講珍奶如何傳到北美、東南亞，(C) 是主題句：1990 年代起開始傳到海外。",
+    "第四段講一大杯全糖的含糖量、店家提供甜度選擇，(D) 是主題句：成功也帶來健康上的疑慮。",
+    "(E) 多出的選項：茶葉要手採和珍奶的起源、傳播與健康疑慮都無關。"
+   ]
+  },
+  "trans": [
+   {
+    "zh": "規律運動不僅有益身體健康，也能有效減輕壓力。",
+    "ref": [
+     "Regular exercise is not only good for our physical health but can also effectively reduce stress.",
+     "Exercising regularly not only benefits our health but also helps relieve stress effectively."
+    ],
+    "tips": "規律運動當主詞：Regular exercise／Exercising regularly（動名詞當主詞，動詞用單數）；not only A but (also) B，A、B 詞性要對稱；be good for…／benefit…；減輕壓力 reduce／relieve stress。"
+   },
+   {
+    "zh": "因此，專家建議青少年每天至少應該運動三十分鐘。",
+    "ref": [
+     "Therefore, experts suggest that teenagers (should) exercise for at least thirty minutes every day.",
+     "As a result, experts recommend that teenagers work out for at least half an hour a day."
+    ],
+    "tips": "suggest／recommend that + S + (should) 原形動詞，不可寫成 exercises；至少 at least；每天 every day（副詞，兩個字）／a day；Therefore 是副詞，前句要用句點。"
+   }
+  ],
+  "essay": {
+   "prompt": "在需要幫助的時刻，陌生人的一個舉動可能讓人難忘。請寫一篇英文作文，文長至少 120 個單詞，文分兩段。第一段描述一次你幫助陌生人、或陌生人幫助你的經驗（例如問路、東西掉了、在路上身體不舒服），說明當時的情況與你的感受；第二段說明你認為人們有時不願意對陌生人伸出援手的原因，以及可以怎麼做讓更多人願意幫忙。",
+   "tips": [
+    "第一段要「具體」：時間、地點、發生了什麼、對方做了什麼、你當下的心情。一兩句對話比一長串形容詞更能拿內容分。",
+    "第二段的原因可寫：以為別人會處理（呼應本卷閱讀的旁觀者效應）、怕惹麻煩、不確定對方是否需要幫忙、趕時間；做法可寫：直接點名請某人幫忙、學會基本急救、從小地方開始。",
+    "可以呼應本卷閱讀的 Kitty Genovese 案或 2019 年監視器研究，但要用自己的話說明，不要整段重述文章。",
+    "可用句型：It never occurred to me that…／What surprised me most was…／One reason is that…; another is that…／If everyone…, …"
+   ]
+  },
+  "vocab": [
+   {
+    "n": 1,
+    "q": "Young children and the elderly are especially ____ to the effects of extreme heat, so they should stay indoors during the hottest hours of the day.",
+    "o": [
+     "eligible",
+     "vulnerable",
+     "immune",
+     "indifferent"
+    ],
+    "a": "B",
+    "ex": "be vulnerable to… 容易受……傷害；後半句「應待在室內」是線索。immune 免疫的（意思相反）；indifferent 漠不關心的；eligible 有資格的。"
+   },
+   {
+    "n": 2,
+    "q": "The new evidence seriously ____ the scientist's earlier theory, forcing her to rethink much of her research.",
+    "o": [
+     "confirmed",
+     "illustrated",
+     "accommodated",
+     "undermined"
+    ],
+    "a": "D",
+    "ex": "undermine 削弱、動搖；forcing her to rethink 被迫重新思考是線索。confirm 證實（相反，最容易誤選）；illustrate 說明；accommodate 容納。"
+   },
+   {
+    "n": 3,
+    "q": "After hours of heated discussion, the committee finally reached a ____ and voted to approve the plan without a single objection.",
+    "o": [
+     "consensus",
+     "contempt",
+     "conscience",
+     "consequence"
+    ],
+    "a": "A",
+    "ex": "reach a consensus 達成共識；without a single objection 沒有人反對是線索。conscience 良心；consequence 後果；contempt 輕視。四字字首相近，要看清楚。"
+   },
+   {
+    "n": 4,
+    "q": "Vegetable prices rose ____ after a powerful typhoon destroyed most of the farms in the area.",
+    "o": [
+     "punctually",
+     "fluently",
+     "drastically",
+     "modestly"
+    ],
+    "a": "C",
+    "ex": "drastically 大幅地、劇烈地；颱風毀掉大部分農田，價格必然暴漲。modestly 小幅地（與颱風的嚴重程度矛盾）；fluently 流利地；punctually 準時地。"
+   },
+   {
+    "n": 5,
+    "q": "A thick layer of dust had ____ on the old piano, which no one in the family had played for years.",
+    "o": [
+     "dissolved",
+     "accumulated",
+     "vanished",
+     "circulated"
+    ],
+    "a": "B",
+    "ex": "accumulate 累積、堆積；a thick layer 厚厚一層、for years 好幾年是線索。circulate 循環、流通；dissolve 溶解；vanish 消失（與「厚厚一層」矛盾）。"
+   },
+   {
+    "n": 6,
+    "q": "More than two-thirds of the world's countries have ____ the death penalty, either in law or in practice.",
+    "o": [
+     "enforced",
+     "abolished",
+     "imposed",
+     "inherited"
+    ],
+    "a": "B",
+    "ex": "abolish 廢除（制度、法律）。impose 施加；enforce 執行（法律）；inherit 繼承。either in law or in practice「在法律上或實際上」是描述廢除的常見說法。"
+   },
+   {
+    "n": 7,
+    "q": "The singer complained that photographers constantly ____ her, following her car and waiting outside her home day and night.",
+    "o": [
+     "nominated",
+     "harassed",
+     "sheltered",
+     "applauded"
+    ],
+    "a": "B",
+    "ex": "harass 騷擾；跟車、日夜守在家門外是具體例子。applaud 鼓掌、讚揚；shelter 庇護；nominate 提名。"
+   },
+   {
+    "n": 8,
+    "q": "For many office workers, a computer has become ____; they simply cannot do their jobs without one.",
+    "o": [
+     "artificial",
+     "temporary",
+     "optional",
+     "indispensable"
+    ],
+    "a": "D",
+    "ex": "indispensable 不可或缺的；分號後 cannot do their jobs without one 是同義改寫。optional 可有可無的（相反）；temporary 暫時的；artificial 人工的。"
+   },
+   {
+    "n": 9,
+    "q": "Rather than avoid the problem any longer, Mia decided to ____ her neighbor about the loud music late at night.",
+    "o": [
+     "conceal",
+     "postpone",
+     "confront",
+     "dismiss"
+    ],
+    "a": "C",
+    "ex": "confront sb about sth 當面和某人談（問題）；Rather than avoid 不再逃避是線索。conceal 隱藏；postpone 延後；dismiss 不予理會，這三個都是「逃避」，與句意相反。"
+   },
+   {
+    "n": 10,
+    "q": "The temperature ____ to minus ten degrees overnight, freezing the water pipes in many old houses.",
+    "o": [
+     "scattered",
+     "soared",
+     "plunged",
+     "wandered"
+    ],
+    "a": "C",
+    "ex": "plunge（溫度、價格）驟降；降到零下十度、水管結冰是線索。soar 飆升（方向相反）；wander 漫步；scatter 散布。"
+   }
+  ],
+  "cloze": [
+   {
+    "text": "Our calendar has 365 days, but the Earth actually takes about 365 and a quarter days to travel around the Sun. Without an extra day every four years, the seasons would slowly {{11}} away from the months we expect them in. After a century, summer would begin almost a month late.\n\nIn 46 BC, the Roman leader Julius Caesar introduced a calendar with a leap day every four years, {{12}} a system that lasted for more than 1,600 years. Yet even this was not quite right. A year is in fact about eleven minutes shorter than 365 and a quarter days, and these minutes slowly added up. By the sixteenth century, the calendar {{13}} about ten days behind the seasons.\n\nTo fix the problem, Pope Gregory XIII ordered in 1582 that ten days be removed from the calendar. In many places, Thursday, October 4 was followed {{14}} by Friday, October 15. He also changed the rule for leap years. A year that ends in 00 is not a leap year {{15}} it can be divided by 400. That is why 2000 was a leap year, but 1900 was not.",
+    "qs": [
+     {
+      "n": 11,
+      "o": [
+       "shift",
+       "settle",
+       "shrink",
+       "sink"
+      ],
+      "a": "A",
+      "ex": "shift away from… 偏離、移動；季節會慢慢「偏離」原本的月份。shrink 縮小；settle 定居、安頓；sink 下沉。"
+     },
+     {
+      "n": 12,
+      "o": [
+       "created",
+       "to create",
+       "creates",
+       "creating"
+      ],
+      "a": "D",
+      "ex": "逗點後的分詞構句，表示前一句造成的結果（= and it created…）；凱撒「建立了」一套制度，主動 → 現在分詞 creating。"
+     },
+     {
+      "n": 13,
+      "o": [
+       "had fallen",
+       "has fallen",
+       "falls",
+       "would fall"
+      ],
+      "a": "A",
+      "ex": "By + 過去時間（By the sixteenth century）表示到那時為止已經完成 → 過去完成式 had fallen（fall behind 落後）。"
+     },
+     {
+      "n": 14,
+      "o": [
+       "occasionally",
+       "gradually",
+       "previously",
+       "immediately"
+      ],
+      "a": "D",
+      "ex": "10 月 4 日（星期四）的下一天「直接」就是 10 月 15 日（星期五）→ immediately。gradually 逐漸地與「直接跳過」矛盾。"
+     },
+     {
+      "n": 15,
+      "o": [
+       "because",
+       "until",
+       "unless",
+       "once"
+      ],
+      "a": "C",
+      "ex": "結尾是 00 的年份不是閏年，「除非」能被 400 整除 → unless（= if… not）；後句 2000 是閏年、1900 不是，正好說明這條規則。"
+     }
+    ]
+   },
+   {
+    "text": "In 1941, the Swiss engineer George de Mestral returned from a walk in the Alps with his dog and noticed that both his pants and the dog's fur were covered in burrs, the small seeds of a wild plant. {{16}} by how firmly they stuck, he examined one under a microscope. He saw that each burr was covered with hundreds of tiny hooks that caught on anything with loops, {{17}} cloth and hair.\n\nDe Mestral immediately saw the possibility of a new kind of fastener. If he could {{18}} this natural design, he could join two pieces of material without buttons or zippers. Making it work, however, took years. After much trial and error, he found that nylon could form strong hooks, and in 1955 he received a patent for his invention, which he called Velcro.\n\nAt first, many people {{19}} the product as ugly and cheap-looking, and fashion designers showed little interest. Its big break came when NASA used it to help astronauts keep tools and food from floating away in space. Today, Velcro is found on everything from children's shoes to hospital equipment. It is also one of the most famous examples of biomimicry, the practice of solving human problems by {{20}} nature.",
+    "qs": [
+     {
+      "n": 16,
+      "o": [
+       "Fascinate",
+       "Fascinated",
+       "To fascinate",
+       "Fascinating"
+      ],
+      "a": "B",
+      "ex": "分詞構句，主詞是 he；他「被」緊黏的程度吸引，被動 → 過去分詞 Fascinated（be fascinated by…）。"
+     },
+     {
+      "n": 17,
+      "o": [
+       "so as",
+       "as well",
+       "as if",
+       "such as"
+      ],
+      "a": "D",
+      "ex": "such as + 名詞 舉例：例如布料和毛髮。as well 也（放句尾）；so as to V 為了；as if 好像（接子句）。"
+     },
+     {
+      "n": 18,
+      "o": [
+       "eliminate",
+       "imitate",
+       "evaluate",
+       "abandon"
+      ],
+      "a": "B",
+      "ex": "模仿大自然的設計來做扣件 → imitate。eliminate 消除；evaluate 評估；abandon 放棄。末段的 biomimicry（仿生學）也是線索。"
+     },
+     {
+      "n": 19,
+      "o": [
+       "preserved",
+       "rewarded",
+       "dismissed",
+       "admired"
+      ],
+      "a": "C",
+      "ex": "dismiss A as B 把 A 看作 B 而不予理會；ugly and cheap-looking、設計師沒興趣是線索。admire A as B 欣賞，與負面評價矛盾。"
+     },
+     {
+      "n": 20,
+      "o": [
+       "learning from",
+       "running out of",
+       "getting rid of",
+       "looking down on"
+      ],
+      "a": "A",
+      "ex": "by + V-ing 藉由……；仿生學就是「向大自然學習」來解決問題 → learning from。run out of 用完；look down on 瞧不起；get rid of 擺脫。"
+     }
+    ]
+   }
+  ],
+  "reading": [
+   {
+    "qs": [
+     {
+      "n": 35,
+      "q": "What is the passage mainly about?",
+      "o": [
+       "A famous story about people failing to help, and how later research has questioned it.",
+       "Why life in big cities makes people cold and selfish.",
+       "How newspapers should report crimes more carefully.",
+       "Why some people are more likely to commit crimes than others."
+      ],
+      "a": "A",
+      "ex": "第一段引出 Genovese 案與「38 位冷漠鄰居」的說法 → 第二段旁觀者效應實驗 → 第三、四段後來的研究推翻或修正了這個說法。"
+     },
+     {
+      "n": 36,
+      "q": "In the experiment by Darley and Latané, students were less likely to get help when ____.",
+      "o": [
+       "they believed other people were also listening",
+       "they were asked to leave the room",
+       "they knew the person who became ill",
+       "they were paid for taking part"
+      ],
+      "a": "A",
+      "ex": "第二段：以為只有自己在聽時，多數人衝出去求援；以為還有另外四個人在聽時，不到三分之一的人行動。"
+     },
+     {
+      "n": 37,
+      "q": "Which of the following is true about the night Kitty Genovese was attacked?",
+      "o": [
+       "The newspaper reported the story the next morning.",
+       "No one called the police that night.",
+       "At least one neighbor tried to help her.",
+       "All thirty-eight neighbors clearly saw the attack."
+      ],
+      "a": "C",
+      "ex": "第三段：至少有一人報警，鄰居 Sophia Farrar 衝出來抱著她。B、C 被第三段推翻；D 報導是兩週後（Two weeks later）。"
+     },
+     {
+      "n": 38,
+      "q": "What can be inferred from the 2019 study?",
+      "o": [
+       "Security cameras prevent most fights in public places.",
+       "Crowds of people always stand and watch.",
+       "Having more people around may actually make help more likely.",
+       "People in Britain are kinder than people in South Africa."
+      ],
+      "a": "C",
+      "ex": "第四段：the more people there were around, the more likely it was that someone would act，與原本的旁觀者效應相反。D 與研究結果相反：十次裡有九次有人出手。"
+     }
+    ],
+    "text": "In the early hours of March 13, 1964, a young woman named Kitty Genovese was attacked outside her apartment in New York City. Two weeks later, The New York Times reported that thirty-eight of her neighbors had watched or heard the attack from their windows, yet not one of them had called the police until it was too late. The story shocked the nation. How could so many ordinary people do nothing while a neighbor was in danger? To many readers, it was proof that city life had made people cold and selfish.\n\nTwo young psychologists, John Darley and Bibb Latané, offered a different explanation. In a famous experiment, they had college students take part in what they thought was a group discussion held over a speaker system. Suddenly, one of the other speakers seemed to become seriously ill. When students believed that they were the only ones listening, most of them rushed out to get help. When they believed that four other people were also listening, fewer than a third did. The researchers called this the bystander effect: the more people who witness an emergency, the less likely any one of them is to step in. Each person assumes that someone else will act, so the sense of responsibility is spread thin.\n\nDecades later, however, researchers took a closer look at the case that had started it all, and they found that the famous newspaper report was greatly exaggerated. Few of the neighbors had actually seen the attack; most had only heard a noise in the night and did not realize what was happening. At least one person did call the police, and a neighbor named Sophia Farrar rushed out of her apartment and held Kitty in her arms as she died. The thirty-eight silent witnesses, it turned out, were more legend than fact.\n\nMore recent evidence paints an even brighter picture of human nature. In 2019, a team of researchers studied security camera videos of more than 200 public fights and arguments in three cities in Britain, the Netherlands, and South Africa. In nine out of ten cases, at least one bystander stepped in to help. What is more, the more people there were around, the more likely it was that someone would act. The bystander effect may still exist in some situations, but the belief that crowds simply stand and watch appears to be wrong."
+   },
+   {
+    "qs": [
+     {
+      "n": 39,
+      "q": "What was the main purpose of the Golden Record?",
+      "o": [
+       "To send scientific data back to NASA.",
+       "To test whether music could be played in space.",
+       "To record the sounds of Jupiter and Saturn.",
+       "To introduce life on Earth to any intelligent beings who might find it."
+      ],
+      "a": "D",
+      "ex": "第一段：designed as a message from Earth to any intelligent beings who might one day find it。B、D 是探測船本身的科學任務，不是唱片的目的。"
+     },
+     {
+      "n": 40,
+      "q": "Which of the following was NOT included on the record?",
+      "o": [
+       "Natural sounds such as thunder",
+       "Music by Bach and Beethoven",
+       "Greetings in many languages",
+       "Video clips of famous cities"
+      ],
+      "a": "D",
+      "ex": "第二段列出照片（images）、自然聲音、音樂、55 種語言的問候；唱片上只有靜態圖片，沒有影片。"
+     },
+     {
+      "n": 41,
+      "q": "Why were diagrams marked on the cover of the record?",
+      "o": [
+       "To show the route the spacecraft would take.",
+       "To explain how to play the record and where it came from.",
+       "To make the record look more beautiful.",
+       "To protect the record from damage in space."
+      ],
+      "a": "B",
+      "ex": "第三段：圖示說明如何用唱針播放、轉速多少，另一張用 14 顆脈衝星畫出太陽在銀河系中的位置。"
+     },
+     {
+      "n": 42,
+      "q": "What does the author suggest in the last paragraph?",
+      "o": [
+       "The record may mean more to humans than to any aliens.",
+       "Sagan regretted sending the record into space.",
+       "Aliens will probably find the record within a few years.",
+       "Voyager 1 will soon return to Earth."
+      ],
+      "a": "A",
+      "ex": "末句：Its real audience, perhaps, was not aliens but ourselves。B 與「要四萬年才接近另一顆恆星」矛盾。"
+     }
+    ],
+    "text": "In 1977, NASA launched two spacecraft, Voyager 1 and Voyager 2, to study Jupiter, Saturn, and the planets beyond them. Their main mission was scientific, but each also carried an unusual passenger: a copper record covered in gold, about the size of a dinner plate. The record was designed as a message from Earth to any intelligent beings who might one day find it, floating among the stars long after the people who made it were gone.\n\nDeciding what to put on the record was a difficult task. A committee led by the astronomer Carl Sagan had less than a year to choose how to represent the whole planet. In the end, the record held more than 100 images, from the structure of human DNA to a woman shopping in a supermarket. It also contained natural sounds, such as thunder, birdsong, laughter, and a kiss, along with about 90 minutes of music ranging from Bach and Beethoven to American rock and roll. Finally, there were greetings in 55 languages, from ancient Sumerian to modern Chinese. One of them was in Min Nan, the language many people in Taiwan grew up speaking: \"Friends of space, how are you all? Have you eaten yet? Come visit us if you have time.\"\n\nOf course, a record is useless if no one knows how to play it. For this reason, the cover was marked with simple diagrams explaining how to use the needle that came with it and how fast the record should turn. Another diagram, a map based on fourteen pulsars, stars that send out regular signals, shows where our Sun is located in the galaxy. The designers hoped that any civilization advanced enough to find the spacecraft would also be clever enough to understand these instructions.\n\nToday, both Voyagers are still traveling. Voyager 1 entered interstellar space, the region beyond the Sun's influence, in 2012, and Voyager 2 followed in 2018, making them the most distant objects humans have ever made. Even so, the chance that anyone will ever find the records is tiny: it will take Voyager 1 about 40,000 years just to pass near another star. Sagan himself was well aware of this. He compared the record to a message in a bottle thrown into the ocean of space. Its real audience, perhaps, was not aliens but ourselves, as a reminder of who we are and what we value."
+   },
+   {
+    "qs": [
+     {
+      "n": 43,
+      "q": "Why is the flying fish so important to the Tao people?",
+      "o": [
+       "It is the only kind of fish found near Orchid Island.",
+       "Its bones are needed to build their canoes.",
+       "It can be sold to tourists at very high prices.",
+       "It shapes their calendar, their beliefs, and their daily life."
+      ],
+      "a": "D",
+      "ex": "第一段：far more than food… its arrival shapes their calendar, their beliefs, and their daily life。"
+     },
+     {
+      "n": 44,
+      "q": "According to the passage, the \"eye\" painted on a tatala is believed to ____.",
+      "o": [
+       "attract more flying fish",
+       "guide the boat and keep the fishermen safe",
+       "show how old the boat is",
+       "frighten away visitors"
+      ],
+      "a": "B",
+      "ex": "第二段：is believed to help the boat find its way and protect the fishermen at sea。"
+     },
+     {
+      "n": 45,
+      "q": "The rules described in the third paragraph are best seen as ____.",
+      "o": [
+       "a punishment for fishermen who break the law",
+       "a way of keeping the sea from being emptied of fish",
+       "a way of selling more dried fish",
+       "a recent idea suggested by scientists"
+      ],
+      "a": "B",
+      "ex": "第三段：they work as a careful system of resource management… prevented their sea from being emptied。C 錯：這些規矩早於現代觀念（long before modern ideas… existed）。"
+     },
+     {
+      "n": 46,
+      "q": "Which of the following best describes the author's attitude toward the future of the flying fish season?",
+      "o": [
+       "Not interested at all",
+       "Without any hope",
+       "Worried but hopeful",
+       "Angry at young people"
+      ],
+      "a": "C",
+      "ex": "末段先講挑戰（漁獲減少、年輕人外移），再以 Still, there are signs of hope 轉折，提到年輕人回鄉學習、學校教族語 → 擔心但抱持希望。"
+     }
+    ],
+    "text": "Every spring, when the warm Kuroshio Current brings huge numbers of flying fish to the waters around Orchid Island, the Tao people who live there begin the most important season of their year. For the Tao, the island's indigenous people, the flying fish is far more than food. It is seen as a gift from the sea, and its arrival shapes their calendar, their beliefs, and their daily life. According to one Tao legend, the king of the flying fish once appeared to their ancestors in a dream and taught them the rules for catching and eating the fish, rules that many families still follow today.\n\nAt the center of the season is the tatala, a wooden canoe built without nails from carefully chosen boards. Each boat is painted with red, white, and black patterns, including a round \"eye\" near both ends that is believed to help the boat find its way and protect the fishermen at sea. Before the season begins, the men gather on the beach for a ceremony to call the flying fish. Traditionally, women are not allowed to touch the canoes, and visitors are asked to admire them only from a distance.\n\nThe rules surrounding the season are strict. While the flying fish are running, fishermen focus on them and on the larger fish that hunt them, leaving the fish around the island's coral reefs alone. Flying fish that are dried in the sun must be eaten before a certain point in the year, and whatever is left after that must be thrown away. These customs may seem strange to outsiders, but researchers point out that they work as a careful system of resource management. By limiting what can be caught and when, the Tao prevented their sea from being emptied long before modern ideas about protecting fish stocks existed.\n\nToday, this way of life faces new challenges. Modern fishing boats from other places compete for the same fish, and catches have dropped in some years. Many young Tao have moved to Taiwan for school and work, and fewer of them know how to build a tatala. Still, there are signs of hope. Some young people have returned to the island to learn from their elders, and local schools now teach children the Tao language and traditional skills. For the Tao, protecting the flying fish season means protecting who they are."
+   }
+  ],
+  "mixed": {
+   "text": "A gap year is a year that students take off before or during college to work, travel, or volunteer. People in favor of gap years say they help young people grow up and discover what they really want to study; others worry that a gap year simply delays education. We asked readers who have taken a gap year to share their experiences.\n\n(A) Hannah, 21: I spent my gap year working at a youth hostel in New Zealand, cleaning rooms and checking in guests from all over the world. I had always been shy, but by the end of the year my confidence had grown so much that I was no longer afraid to speak up in class.\n\n(B) Kai, 20: I volunteered at an elementary school in a small mountain village, helping children with their reading. I wasn't paid, but seeing the kids improve made me realize I wanted to teach. I'm now in a teacher training program.\n\n(C) Lily, 19: I worked part-time at a bakery to save some money and spent my evenings taking online courses in graphic design. By the time I started college, I already had a small collection of my own work to show professors.\n\n(D) Marcus, 22: Honestly, my gap year was a waste. I had no real plan, so I spent most of the year sleeping late and playing video games. Looking back, I should have planned what I wanted to do before I left school.\n\n(E) Nina, 20: I joined an unpaid program protecting sea turtles in Costa Rica. Picking plastic off the beaches every morning opened my eyes to how much trash ends up in the ocean. When I came home, I changed my major to marine biology.\n\n(F) Oscar, 21: I took a full-time job at a technology company, testing new software. The work was not exciting, but I saved enough money to pay for my first two years of college, so I don't have to take out a student loan.\n\nSummary: Most readers felt that their gap year helped them become more {{47}} or find a direction in life, but one reader's story shows that the year may easily be wasted without careful {{48}}.",
+   "q47": {
+    "ans": [
+     "confident",
+     "mature"
+    ],
+    "ref": "confident（A 的 confidence 改成形容詞；become more + 形容詞）；寫 mature（引言 grow up 的意思）亦可",
+    "q": "請從讀者留言中找出一個單詞（依文法需要做適當字形變化），填入上方摘要（Summary）的空格 47。"
+   },
+   "q48": {
+    "ans": [
+     "planning"
+    ],
+    "ref": "planning（D 的 plan／should have planned；careful 是形容詞，後面要接名詞，用動名詞 planning）",
+    "q": "請從讀者留言中找出一個單詞（依文法需要做適當字形變化），填入上方摘要（Summary）的空格 48。"
+   },
+   "q49": {
+    "q": "From (A) to (F) in the readers' posts above, which ONES describe a gap year in which the writer earned money?",
+    "o": [
+     "Hannah, 21",
+     "Kai, 20",
+     "Lily, 19",
+     "Marcus, 22",
+     "Nina, 20",
+     "Oscar, 21"
+    ],
+    "a": "ACF",
+    "ex": "A 在青年旅館工作；C 在麵包店打工存錢；F 全職工作存夠兩年學費。B、E 明說沒有薪水（wasn't paid／unpaid program）；D 整年沒有工作。"
+   },
+   "q50": {
+    "q": "Which phrase in the readers' posts means \"made someone aware of something that he or she had not noticed or understood before\"?",
+    "ans": [
+     "opened my eyes to",
+     "opened one's eyes to",
+     "open one's eyes to",
+     "opened my eyes"
+    ],
+    "ref": "opened my eyes to（E；open one's eyes to… 使某人看清、開眼界）"
+   }
+  },
+  "pdf": "mock-pdf/advanced-F.pdf"
  }
 ];
