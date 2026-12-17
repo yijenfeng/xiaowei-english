@@ -5,6 +5,7 @@ import os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mock_data_a import PAPER_A
 from mock_data_b import PAPER_B
 from mock_data_c import PAPER_C
+from mock_data_d import PAPER_D
 from mock_data_e import PAPER_E
 from mock_data_f import PAPER_F
 
@@ -71,9 +72,10 @@ def build(p, seed):
     for i in range(31, 35): assert '{{%d}}' % i in p['struct']['text'], i
     return out
 
+PAPER_D['pdf'] = 'mock-pdf/advanced-D.pdf'
 PAPER_E['pdf'] = 'mock-pdf/advanced-E.pdf'
 PAPER_F['pdf'] = 'mock-pdf/advanced-F.pdf'
-papers = [build(PAPER_A, 116001), build(PAPER_B, 116002), build(PAPER_C, 116003), build(PAPER_E, 116005), build(PAPER_F, 116006)]
+papers = [build(PAPER_A, 116001), build(PAPER_B, 116002), build(PAPER_C, 116003), build(PAPER_D, 116004), build(PAPER_E, 116005), build(PAPER_F, 116006)]
 for p in papers:
     keys = [q['a'] for q in p['vocab']] + [q['a'] for c in p['cloze'] for q in c['qs']] + [q['a'] for r in p['reading'] for q in r['qs']]
     print(p['id'], ''.join(keys), {k: keys.count(k) for k in L})
